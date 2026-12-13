@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./streaming-renderer-Bilf3MT4.js","./browser-logger-DheoDtnK.js","./preload-helper-CCMZs0eX.js","./shell-DxjW_WfV.js","./composer-wXeGupJe.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-CCMZs0eX.js";var t={init:async(t,n,r)=>{await(await e(()=>import(`./streaming-renderer-Bilf3MT4.js`),__vite__mapDeps([0,1,2]),import.meta.url)).configureReferences(n),await(await e(()=>import(`./shell-DxjW_WfV.js`),__vite__mapDeps([3,4,2]),import.meta.url)).init(t,n,r??{})}};window.CopilotRR=t;export{t as CopilotRR};

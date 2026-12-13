@@ -1,0 +1,1 @@
+!function(){var e=_ge("b-scopeListItem-copilotsearch");e&&sj_be(e,"click",function(){"u">typeof Log&&Log.LogFilterFlare&&Log.LogFilterFlare(["cpltsrchscope"])});var o=_ge("b-scopeListItem-menu");o&&sj_be(o,"click",function(){"u">typeof Log&&Log.LogFilterFlare&&Log.LogFilterFlare(["cpsmore"])})}();
